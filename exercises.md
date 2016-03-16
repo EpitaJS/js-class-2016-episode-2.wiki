@@ -1,6 +1,21 @@
 
 ## Preparations
 
+### set up environment
+If you are **not using linux** :
+* download VirtualBox for Windows :
+* install it (answer yes to all popups)
+* download this file : XXX
+* Lanch VirtualBox, then :
+  * select "File -> Import appliance..." in the menu
+  * select the previously downloaded file
+  * in the following confirmation Window, tick [x] "Reinitialize the MAC adress of all network cards"
+  * validate and import
+  * When import is done, select the new virtual machine in VirtualBox and click "start"
+
+Notes : The VM is a tailored development box 
+- user/pass = sam/sam
+
 ### open those links :
 * http://devdocs.io/
 
