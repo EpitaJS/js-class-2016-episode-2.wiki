@@ -1,7 +1,11 @@
 
 ## Preparations
 
-### set up environment
+### Create accounts
+- [ ] Github
+- [ ] Heroku https://www.heroku.com/
+
+### set up dev environment
 If you are **not using linux** :
 * download VirtualBox for Windows :
 * install it (answer yes to all popups)
@@ -13,18 +17,18 @@ If you are **not using linux** :
   * validate and import
   * When import is done, select the new virtual machine in VirtualBox and click "start"
 
-Notes : The VM is a tailored development box 
+Notes : The VM is a tailored development box
 - user/pass = sam/sam
+- if you're curious : https://github.com/Offirmo-team/wiki/wiki/Environnement-de-dev-open-source-virtualis%C3%A9-(VOSDE)
 
 ### open those links :
 * http://devdocs.io/
 
 * grab the sources :
-  - [ ] fork this repo
+  - [ ] **fork** this repo
   - [ ] clone it
 * then from inside the sources :
   - [ ] `nvm install 5`
   - [ ] `npm install`
-
 
 
