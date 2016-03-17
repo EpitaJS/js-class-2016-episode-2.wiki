@@ -27,7 +27,7 @@ Notes : This VM is a tailored development box :
 
 ## prepare the sources
 * grab the sources :
-  - [ ] **fork** this repo
+  - [ ] **fork** this repo : (not ready yet)
   - [ ] clone it
 * then from inside the sources :
   - [ ] `nvm install 5`
