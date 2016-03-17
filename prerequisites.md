@@ -9,7 +9,7 @@
 If you are **not using linux** :
 * download VirtualBox for Windows : https://www.virtualbox.org/wiki/Downloads
 * install it (answer yes to all popups)
-* download this file : http://mab.to/DfbbpFiM4
+* download this file : http://mab.to/VdrdJTrB0
 * Lanch VirtualBox, then :
   * select "File -> Import appliance..." in the menu
   * select the previously downloaded file
