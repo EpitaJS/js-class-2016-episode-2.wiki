@@ -16,7 +16,7 @@ If you are **not using linux** :
   * validate and import
   * When import is done, select the new virtual machine in VirtualBox and click "start"
 
-Notes : The VM is a tailored development box
+Notes : This VM is a tailored development box :
 - user/pass = sam/sam (= gender neutral : Samuel, Samantha, Samson, Samira, Samwise, Samir, Samya… ;)
 - if you're curious : https://github.com/Offirmo-team/wiki/wiki/Environnement-de-dev-open-source-virtualis%C3%A9-(VOSDE)
 
